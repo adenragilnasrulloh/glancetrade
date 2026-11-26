@@ -209,12 +209,12 @@ const unsubscribe = bridge.onEvenHubEvent(async (event) => {
       }
       page = 1
     } else if (page === 1) {
-      // Tap confirms the alert — the write action.
+      // Tap confirms the alert — the write action. Then show paper PnL page.
       if (t) {
         alertPrice = t.last * (1 + alertPct / 100)
         alertSymbol = t.symbol
       }
-      page = 0
+      page = 2
     } else {
       page = 0
     }
